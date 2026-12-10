@@ -18,3 +18,6 @@ async def validate_file(file: UploadFile):
         raise HTTPException(status_code=400, detail="Empty file")
 
     return content
+
+
+
